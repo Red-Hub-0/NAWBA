@@ -1,0 +1,44 @@
+{
+  "inputs": [
+    "on",
+    "off",
+    "v0"
+  ],
+  "gates": [
+    {
+      "id": "g8",
+      "type": "NOT",
+      "in": [
+        "v0"
+      ]
+    },
+    {
+      "id": "g9",
+      "type": "AND",
+      "in": [
+        "on",
+        "v0"
+      ]
+    },
+    {
+      "id": "g10",
+      "type": "OR",
+      "in": [
+        "off",
+        "g9"
+      ]
+    },
+    {
+      "id": "g11",
+      "type": "AND",
+      "in": [
+        "on",
+        "g8"
+      ]
+    }
+  ],
+  "outputs": {
+    "joue": "g11",
+    "arrete": "g10"
+  }
+}
